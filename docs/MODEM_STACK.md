@@ -31,11 +31,8 @@ On `boot`, if the property is `1`:
 1. `qrtr-cfg 1`
 2. `start vendor.pd-mapper`
 3. Create the `tqftpserv` directories in `/data/vendor`
-4. `write /sys/class/firmware/timeout 1`
-5. `start vendor.tqftpserv`
-6. `start vendor.rmtfs`
-
-The firmware loader's sysfs fallback timeout is set to 1 second.
+4. `start vendor.tqftpserv`
+5. `start vendor.rmtfs`
 
 ## `rmtfs` options
 
