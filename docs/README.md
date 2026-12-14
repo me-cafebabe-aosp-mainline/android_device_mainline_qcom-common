@@ -58,6 +58,7 @@ In `hardware/mainline/qcom/`:
 | Component | README |
 |-----------|--------|
 | `hexagonrpc` | `hexagonrpc/README.md` |
+| `power-off-alarm` | `power-off-alarm/README.md` |
 | `libsensors_libssc` | `libraries/libsensors_libssc/README.md` |
 | `pil-squasher` | `pil-squasher/README.md` |
 | `tqftpserv` | `tqftpserv/README.md` |

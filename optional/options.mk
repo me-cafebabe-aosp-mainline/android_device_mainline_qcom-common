@@ -67,6 +67,9 @@ endif
 # Graphics HALs
 TARGET_GRAPHICS_ALLOCATOR_HAL ?= minigbm-upstream
 
+# Power-off alarm
+TARGET_USES_POWEROFF_ALARM ?= true
+
 # Time
 TARGET_USES_TIMEKEEP ?= true
 

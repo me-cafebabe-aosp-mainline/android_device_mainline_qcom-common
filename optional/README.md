@@ -5,6 +5,13 @@
 |-------|-----------|-------------|
 | qcom-caf-aidl | boot-hal_qcom-caf-aidl | Downstream boot control HAL from hardware/qcom-caf/bootctrl |
 
+## Power-off alarm
+
+### TARGET_USES_POWEROFF_ALARM
+| Value | Directory | Description |
+|-------|-----------|-------------|
+| true | power-off-alarm | RTC alarm for DeskClock. See `hardware/mainline/qcom/power-off-alarm/README.md` |
+
 ## Time
 
 ### TARGET_USES_TIMEKEEP
