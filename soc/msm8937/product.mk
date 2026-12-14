@@ -25,6 +25,20 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     init.mainline.qcom.msm8937.rc
 
+# Modem
+PRODUCT_PACKAGES += \
+    rmtfs \
+    rmtfs.rc \
+    tqftpserv \
+    tqftpserv.rc
+
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.qcom.soc.enable_modem_services=1
+
+# QRTR
+PRODUCT_PACKAGES += \
+    qrtr-cfg
+
 # Wi-Fi
 PRODUCT_PACKAGES += \
     WcnssWifiOverlay
