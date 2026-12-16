@@ -6,7 +6,10 @@ init_daemon_domain(vendor_start_remoteproc);
 set_prop(vendor_start_remoteproc, vendor_remoteproc_prop)
 
 allow vendor_start_remoteproc kmsg_device:chr_file rw_file_perms;
+allow vendor_start_remoteproc sysfs:dir r_dir_perms;
 allow vendor_start_remoteproc vendor_shell_exec:file { entrypoint rx_file_perms };
 allow vendor_start_remoteproc vendor_sysfs_remoteproc:dir r_dir_perms;
 allow vendor_start_remoteproc vendor_sysfs_remoteproc:file rw_file_perms;
 allow vendor_start_remoteproc vendor_toolbox_exec:file rx_file_perms;
+
+dontaudit vendor_start_remoteproc kernel:system syslog_read;
