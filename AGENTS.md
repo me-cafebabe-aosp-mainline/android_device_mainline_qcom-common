@@ -19,9 +19,6 @@ in `soc/<family>/`; Qualcomm HALs and daemons live in
 
 ## Hard rules
 
-- No Android build, flashing or test without asking the human first
-  (`general` skill, "Rules for AI Agents").
-- Do not search from the AOSP tree root.
 - Keep device specific values out of `soc/<family>/`.
 - Do not depend on `device/mainline/qcom-common-ext`.
 - Add every new SoC to `soc/README.md` and to the mapping in
