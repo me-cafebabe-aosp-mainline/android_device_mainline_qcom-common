@@ -77,4 +77,4 @@ done until one device boots. The kernel for the family is covered in
 - [ ] Every `TARGET_QCOM_SOC` value you add resolves to a family
 - [ ] `soc/README.md` updated
 - [ ] No device specific values in `soc/<family>/` (see
-      `hardware/mainline/common/docs/SCOPE.md`)
+      `general` skill, "Scope of a change")
