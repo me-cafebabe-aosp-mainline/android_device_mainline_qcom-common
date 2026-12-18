@@ -15,6 +15,7 @@ the downstream vendor tree.
 | Vulkan | `freedreno` Vulkan (`BOARD_MESA3D_VULKAN_DRIVERS`), **not** for legacy families |
 | minigbm platform | `msm` |
 | `ro.opengles.version` | `optional/mesa/product.mk` sets 3.2 when `TARGET_GRAPHICS` is `mesa`. Legacy families get it from `msm_drm_quirks` instead |
+| Second graphics queue | skiavk (`TARGET_USES_VULKAN`) aborts without two graphics queues. Turnip emulates the second one through a driconf default, but the Android build of Mesa enables xmlconfig, which drops the built-in defaults. `optional/mesa/product.mk` sets `vendor.mesa.tu.emulate.second.queue=true` with Vulkan |
 | Display and allocator HALs | The common options; see the common [optional modules](../../common/docs/CHOOSING_OPTIONAL_MODULES.md) |
 
 ### Why no Vulkan on legacy families
@@ -58,3 +59,4 @@ version and the workaround properties that Mesa and minigbm need.
 | No `/dev/dri/card0` | The `msm` and panel modules in `modules.load.basic`; [KERNELS.md](KERNELS.md) |
 | GPU does not start | The `*_zap` file and the `linux-firmware` files in the kernel log |
 | Graphics corruption on A5xx | `vendor.mesa.fd.mesa.debug` and `vendor.minigbm.avoid_ubwc` were set |
+| RenderThread aborts in `VulkanManager::setupDevice` with `queueCount < kRequestedQueueCount`, boot loops | `vendor.mesa.tu.emulate.second.queue` is `true` |
