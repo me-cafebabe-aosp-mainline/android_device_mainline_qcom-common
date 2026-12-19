@@ -39,6 +39,8 @@ on post-fs-data
 on start_modem_services && property:ro.vendor.qcom.soc.enable_modem_services=1
     stop vendor.modemmanager
 
+    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet.ko
+
     exec - root -- /vendor/bin/qrtr-cfg 1
 
     start vendor.pd-mapper
