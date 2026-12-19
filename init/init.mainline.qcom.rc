@@ -28,17 +28,18 @@ on init
     symlink /dev/mmcblk0rpmb /dev/block/mmcblk0rpmb
 
 # Modem
-on boot && property:ro.vendor.qcom.soc.enable_modem_services=1
-    exec - root -- /vendor/bin/qrtr-cfg 1
-
-    start vendor.pd-mapper
-
+on post-fs-data
     mkdir /data/vendor/tmp
     mkdir /data/vendor/tmp/tqftpserv
     mkdir /data/vendor/readonly
     mkdir /data/vendor/readonly/firmware
     mkdir /data/vendor/readonly/firmware/image
     mkdir /data/vendor/readwrite
+
+on boot && property:ro.vendor.qcom.soc.enable_modem_services=1
+    exec - root -- /vendor/bin/qrtr-cfg 1
+
+    start vendor.pd-mapper
 
     start vendor.tqftpserv
     start vendor.rmtfs

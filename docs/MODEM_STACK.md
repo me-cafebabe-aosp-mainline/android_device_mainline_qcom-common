@@ -30,9 +30,8 @@ On `boot`, if the property is `1`:
 
 1. `qrtr-cfg 1`
 2. `start vendor.pd-mapper`
-3. Create the `tqftpserv` directories in `/data/vendor`
-4. `start vendor.tqftpserv`
-5. `start vendor.rmtfs`
+3. `start vendor.tqftpserv`
+4. `start vendor.rmtfs`
 
 ## `rmtfs` options
 
