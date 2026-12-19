@@ -36,7 +36,7 @@ on post-fs-data
     mkdir /data/vendor/readonly/firmware/image
     mkdir /data/vendor/readwrite
 
-on boot && property:ro.vendor.qcom.soc.enable_modem_services=1
+on start_modem_services && property:ro.vendor.qcom.soc.enable_modem_services=1
     exec - root -- /vendor/bin/qrtr-cfg 1
 
     start vendor.pd-mapper
@@ -69,6 +69,7 @@ on property:vendor.remoteproc.trigger_start=*
 on start_all_remoteproc
     trigger firmware_mounts_complete
     exec u:r:vendor_start_remoteproc:s0 -- /vendor/bin/sh /vendor/bin/init.mainline.qcom.start_remoteproc.sh
+    trigger start_modem_services
 
 # Set SoC properties
 on property:vendor.qcom.soc.machine=*

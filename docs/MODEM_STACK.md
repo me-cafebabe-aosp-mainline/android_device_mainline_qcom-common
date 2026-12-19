@@ -26,7 +26,7 @@ stopped on `shutdown`.
 
 ## Start sequence
 
-On `boot`, if the property is `1`:
+On `start_modem_services` (triggered by `start_all_remoteproc`), if the property is `1`:
 
 1. `qrtr-cfg 1`
 2. `start vendor.pd-mapper`
