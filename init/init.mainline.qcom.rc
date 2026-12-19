@@ -28,6 +28,9 @@ on init
     symlink /dev/mmcblk0rpmb /dev/block/mmcblk0rpmb
 
 # Modem
+on early-init
+    stop vendor.modemmanager
+
 on post-fs-data
     mkdir /data/vendor/tmp
     mkdir /data/vendor/tmp/tqftpserv
@@ -45,6 +48,8 @@ on start_modem_services && property:ro.vendor.qcom.soc.enable_modem_services=1
 
     start vendor.tqftpserv
     start vendor.rmtfs
+
+    start vendor.modemmanager
 
 on shutdown
     stop vendor.rmtfs
