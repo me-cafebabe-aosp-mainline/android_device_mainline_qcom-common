@@ -28,10 +28,11 @@ stopped on `shutdown`.
 
 On `start_modem_services` (triggered by `start_all_remoteproc`), if the property is `1`:
 
-1. `qrtr-cfg 1`
-2. `start vendor.pd-mapper`
-3. `start vendor.tqftpserv`
-4. `start vendor.rmtfs`
+1. Load necessary kernel modules that aren't automatically loaded by ueventd
+2. `qrtr-cfg 1`
+3. `start vendor.pd-mapper`
+4. `start vendor.tqftpserv`
+5. `start vendor.rmtfs`
 
 ## `rmtfs` options
 
