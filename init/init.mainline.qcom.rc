@@ -7,25 +7,15 @@ import /vendor/etc/init/hw/init.mainline.rc
 import /vendor/etc/init/hw/init.mainline.qcom.${ro.vendor.qcom.soc.family}.rc
 import /vendor/etc/init/hw/init.qcom.usb.rc
 
-# init.mainline.qcom.sh service
-service vendor.init-mainline-qcom-sh /vendor/bin/init.mainline.qcom.sh
-    user root
-    group root
-    oneshot
-    disabled
-
-on init
-    start vendor.init-mainline-qcom-sh
-
-# Graphics (Mesa)
-on property:ro.hardware.egl=mesa && property:vendor.qcom.soc.msm_drm.gles_version=*
-    setprop ro.opengles.version ${vendor.qcom.soc.msm_drm.gles_version}
-
 # Block device symlinks
 on init
     mkdir /dev/block/bootdevice
     symlink /dev/block/by-name /dev/block/bootdevice/by-name
     symlink /dev/mmcblk0rpmb /dev/block/mmcblk0rpmb
+
+# Graphics (Mesa)
+on property:ro.hardware.egl=mesa && property:vendor.qcom.soc.msm_drm.gles_version=*
+    setprop ro.opengles.version ${vendor.qcom.soc.msm_drm.gles_version}
 
 # Modem
 on early-init
@@ -69,6 +59,16 @@ service vendor.qseecomd /vendor/bin/qseecomd
 on post-fs
     start vendor.qseecomd
 
+# Qualcomm mainline init script
+service vendor.init-mainline-qcom-sh /vendor/bin/init.mainline.qcom.sh
+    user root
+    group root
+    oneshot
+    disabled
+
+on init
+    start vendor.init-mainline-qcom-sh
+
 # Remoteproc
 on property:vendor.remoteproc.trigger_start=*
     exec u:r:vendor_start_remoteproc:s0 -- /vendor/bin/sh /vendor/bin/init.mainline.qcom.start_remoteproc.sh ${vendor.remoteproc.trigger_start}
@@ -78,7 +78,7 @@ on start_all_remoteproc
     exec u:r:vendor_start_remoteproc:s0 -- /vendor/bin/sh /vendor/bin/init.mainline.qcom.start_remoteproc.sh
     trigger start_modem_services
 
-# Set SoC properties
+# SoC properties
 on property:vendor.qcom.soc.machine=*
     setprop ro.soc.model ${vendor.qcom.soc.machine}
 
