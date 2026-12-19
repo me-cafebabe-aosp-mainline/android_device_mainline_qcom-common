@@ -37,12 +37,16 @@ on post-fs-data
     mkdir /data/vendor/readwrite
 
 on start_modem_services && property:ro.vendor.qcom.soc.enable_modem_services=1
+    stop vendor.modemmanager
+
     exec - root -- /vendor/bin/qrtr-cfg 1
 
     start vendor.pd-mapper
 
     start vendor.tqftpserv
     start vendor.rmtfs
+
+    enable vendor.modemmanager
 
 on shutdown
     stop vendor.rmtfs
