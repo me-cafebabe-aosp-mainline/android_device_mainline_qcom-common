@@ -53,6 +53,11 @@ $(call soong_config_set_bool,libion,legacy_impl,$(TARGET_QCOM_SOC_FAMILY_DOWNSTR
 PRODUCT_PACKAGES += \
     media_profiles.xml
 
+# Modem
+PRODUCT_PACKAGES += \
+    qmi-network \
+    qmicli.vendor
+
 # Mountpoint
 ifeq ($(SOONG_CONFIG_mainline_qcom_common_path_hardware_qcom_caf_common_is_absent),true)
 PRODUCT_PACKAGES += \
