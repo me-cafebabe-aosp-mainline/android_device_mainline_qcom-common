@@ -55,7 +55,7 @@ For the generic parts of a device tree, see the common
 | `/dev/block/bootdevice` | Symlinks to `by-name` and the boot device |
 | `init.mainline.qcom.sh` | Reads `/sys/devices/soc0/{family,machine,revision,soc_id}` into `vendor.qcom.soc.*`; sets `ro.soc.model` |
 | Persist | Overlayfs on `/mnt/vendor/persist` with its layers in `/mnt/vendor` |
-| Modem services | Started when `ro.vendor.qcom.soc.enable_modem_services=1` ([MODEM_STACK.md](MODEM_STACK.md)) |
+| Modem services | Started when `vendor.qcom.soc.enable_modem_services=1` ([MODEM_STACK.md](MODEM_STACK.md)) |
 | `qseecomd` | Started at `post-fs`, see [QSEECOM.md](QSEECOM.md) |
 | Remoteproc | `start_all_remoteproc` trigger and `vendor.remoteproc.trigger_start` |
 | USB | Controller property forwarding, `init.qcom.usb.rc` |

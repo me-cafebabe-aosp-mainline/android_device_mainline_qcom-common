@@ -33,7 +33,7 @@ PRODUCT_PACKAGES += \
     tqftpserv.rc
 
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.vendor.qcom.soc.enable_modem_services=1
+    vendor.qcom.soc.enable_modem_services?=1
 
 # QRTR
 PRODUCT_PACKAGES += \

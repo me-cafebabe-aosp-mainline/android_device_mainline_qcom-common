@@ -6,7 +6,7 @@ describes the daemons and how `qcom-common` runs them. (QSEECOM is a
 different interface: see [QSEECOM.md](QSEECOM.md).) The sources are
 in `hardware/mainline/qcom/`.
 
-**TL;DR:** set `ro.vendor.qcom.soc.enable_modem_services=1` (the SoC
+**TL;DR:** set `vendor.qcom.soc.enable_modem_services=1` (the SoC
 `product.mk` does, once tested) and `qcom-common` starts `qrtr-cfg`, `pd-mapper`,
 `tqftpserv` and `rmtfs` at `boot`.
 
@@ -21,7 +21,7 @@ in `hardware/mainline/qcom/`.
 
 All run in class `core` as `root`, group `system`, and log to the
 kernel log. `pd-mapper`, `tqftpserv` and `rmtfs` are started on `boot`
-when `ro.vendor.qcom.soc.enable_modem_services=1`, and `rmtfs` is
+when `vendor.qcom.soc.enable_modem_services=1`, and `rmtfs` is
 stopped on `shutdown`.
 
 ## Start sequence
@@ -61,7 +61,7 @@ Where the firmware goes: [FIRMWARE.md](FIRMWARE.md).
 
 | Item | Meaning |
 |------|---------|
-| `ro.vendor.qcom.soc.enable_modem_services` | `1` to run the stack; set by the SoC `product.mk` |
+| `vendor.qcom.soc.enable_modem_services` | `1` to run the stack; set by the SoC `product.mk` |
 | `ro.vendor.qcom.soc.family` | Family, set from `TARGET_QCOM_SOC_FAMILY` |
 | `/dev/qcom_rmtfs_mem*` | rmtfs shared memory, label `rmtfs_device` |
 | `/dev/fastrpc-*` | FastRPC nodes, `0600 system system` |
@@ -71,7 +71,7 @@ SELinux: `rmtfs.te`, `tqftpserv.te`, `pd_mapper.te`, `qrtr.te` and
 
 ## Enabling it for a SoC family
 
-`soc/<family>/product.mk` sets `ro.vendor.qcom.soc.enable_modem_services`.
+`soc/<family>/product.mk` sets `vendor.qcom.soc.enable_modem_services`.
 Add it for a family only after the modem stack has been tested on
 hardware of that family. Today `msm8998` and `sm7150` have it.
 

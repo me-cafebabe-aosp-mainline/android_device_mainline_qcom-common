@@ -27,7 +27,7 @@ PRODUCT_PACKAGES += \
     rmtfs.rc
 
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.vendor.qcom.soc.enable_modem_services=1
+    vendor.qcom.soc.enable_modem_services?=1
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
