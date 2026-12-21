@@ -61,11 +61,13 @@ PRODUCT_PACKAGES += \
 # Mountpoint
 ifeq ($(SOONG_CONFIG_mainline_qcom_common_path_hardware_qcom_caf_common_is_absent),true)
 PRODUCT_PACKAGES += \
+    mainline_qcom-common_vendor_bt_firmware_mountpoint \
     mainline_qcom-common_vendor_dsp_mountpoint \
     mainline_qcom-common_vendor_firmware_mnt_mountpoint \
     mainline_qcom-common_vendor_firmware-modem_mountpoint
 else
 PRODUCT_PACKAGES += \
+    vendor_bt_firmware_mountpoint \
     vendor_dsp_mountpoint \
     vendor_firmware_mnt_mountpoint \
     vendor_firmware-modem_mountpoint

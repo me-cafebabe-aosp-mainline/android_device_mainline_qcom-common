@@ -57,6 +57,7 @@ in `davinci_mainline`).
 | `/vendor/firmware-modem` | Similar to above, necessary when the device has another partition mounting to the above mountpoint (e.g. Samsung MSM8916). |
 | `/firmware` | Root symlink to `/vendor/firmware_mnt` (set by `qcom-common`) |
 | `/firmware-modem` | Root symlink to `/vendor/firmware-modem` (set by `qcom-common`) |
+| `/vendor/bt_firmware` | Mountpoint of the Bluetooth firmware partition. Mount it with the `firmware_mnt_file` context, like `/vendor/firmware_mnt` |
 | `/vendor/dsp` | Mountpoint of the DSP partition |
 | `/mnt/vendor/persist` | Calibration data. `qcom-common` overlays it with a writable layer at `post-fs` |
 

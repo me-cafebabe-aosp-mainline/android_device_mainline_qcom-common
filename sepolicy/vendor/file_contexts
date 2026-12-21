@@ -36,6 +36,7 @@
 /firmware						u:object_r:firmware_mnt_file:s0
 /firmware-modem						u:object_r:firmware_mnt_file:s0
 /(vendor|system/vendor)/firmware_mnt(/.*)?		u:object_r:firmware_mnt_file:s0
+/(vendor|system/vendor)/bt_firmware(/.*)?		u:object_r:firmware_mnt_file:s0
 /(vendor|system/vendor)/firmware-modem(/.*)?		u:object_r:firmware_mnt_file:s0
 
 # Persist
