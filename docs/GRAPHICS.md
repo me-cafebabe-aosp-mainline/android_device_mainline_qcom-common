@@ -26,6 +26,14 @@ stack either. So `qcom-common` adds the freedreno Vulkan driver only
 when `TARGET_QCOM_SOC_FAMILY_IS_LEGACY` is not `true` (the `apq*` and
 `msm*` families).
 
+### No Vulkan rendering for apps on Adreno 610
+
+Turnip reports Vulkan 1.0 for GPUs without hardware multiview, such as
+Adreno 610. HWUI needs Vulkan 1.1, and every app that draws aborts with
+`physDeviceProperties.apiVersion < VK_MAKE_VERSION(1, 1, 0)`. Set
+`TARGET_USES_VULKAN := false` in `soc/<family>/product.mk`, so HWUI
+draws with OpenGL ES. The Vulkan driver stays installed.
+
 ## GPU firmware
 
 | File | Source | Packaged as |
