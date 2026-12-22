@@ -36,6 +36,9 @@
 - Qualcomm Snapdragon 670 `sdm670`
 - Qualcomm Snapdragon 710 `sdm710`
 
+### sm6125
+- Qualcomm Snapdragon 665 `sm6125`
+
 ### sm7150
 - Qualcomm Snapdragon 730 `sm7150-aa`
 - Qualcomm Snapdragon 730G `sm7150-ab`
