@@ -5,4 +5,5 @@
 
 # Block device symlinks
 on init
-    symlink /dev/block/platform/${ro.boot.boot_devices} /dev/block/bootdevice
+    mkdir /dev/block/bootdevice
+    symlink /dev/block/by-name /dev/block/bootdevice/by-name
