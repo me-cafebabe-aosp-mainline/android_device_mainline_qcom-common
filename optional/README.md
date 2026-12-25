@@ -17,6 +17,7 @@
 ### TARGET_RADIO_HAL
 | Value | Directory | Description |
 |-------|-----------|-------------|
+| qmi | radio-hal_qmi | Pure-QMI AIDL v5 Radio HAL over QRTR (Rust APEX). See `hardware/mainline/qcom-experimental/radio/README.md`, was primarily tested on SM8250 SoC. |
 | qrild | radio-hal_qrild | A fork of [aospm qrild](https://github.com/aospm/qrild), located at `hardware/mainline/aospm/qrild`, was primarily tested on SDM845 and SDM429 SoC. |
 
 ## Time
