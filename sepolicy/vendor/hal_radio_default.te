@@ -1,0 +1,1 @@
+allow hal_radio_default self:qipcrtr_socket create_socket_perms_no_ioctl;
