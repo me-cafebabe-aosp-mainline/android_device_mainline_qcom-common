@@ -11,4 +11,4 @@ on early-boot
 # Modem
 on property:sys.bootstat.first_boot_completed=1 && property:vendor.qcom.soc.machine=MSM8917
     exec - root -- /vendor/bin/qmicli -d qrtr://0 --dpm-open-port="hw-data-ep-type=bam-dmux,hw-data-ep-iface-number=0,hw-data-rx-id=1,hw-data-tx-id=1"
-    restart vendor.modemmanager
+    restart --only-if-running vendor.modemmanager
