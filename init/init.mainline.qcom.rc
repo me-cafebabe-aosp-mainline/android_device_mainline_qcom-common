@@ -15,6 +15,7 @@ on init
 
     mkdir /dev/bsg 0755 root root
     symlink /dev/ufs-bsg0 /dev/bsg/ufs-bsg0
+    symlink /dev/ufs-bsg0 /dev/ufs-bsg
 
 # Graphics (Mesa)
 on property:ro.hardware.egl=mesa && property:vendor.qcom.soc.msm_drm.gles_version=*
