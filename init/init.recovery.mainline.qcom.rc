@@ -7,3 +7,6 @@
 on init
     mkdir /dev/block/bootdevice
     symlink /dev/block/by-name /dev/block/bootdevice/by-name
+
+    mkdir /dev/bsg 0755 root root
+    symlink /dev/ufs-bsg0 /dev/bsg/ufs-bsg0
