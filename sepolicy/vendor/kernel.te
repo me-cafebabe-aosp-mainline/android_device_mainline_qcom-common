@@ -1,2 +1,4 @@
 r_dir_file(kernel, firmware_mnt_file)
 r_dir_file(kernel, wcnss_persist_file)
+
+allow kernel firmware_mnt_file:system firmware_load;

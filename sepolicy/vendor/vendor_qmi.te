@@ -1,0 +1,2 @@
+type vendor_qmi, domain;
+type vendor_qmi_exec, exec_type, vendor_file_type, file_type;

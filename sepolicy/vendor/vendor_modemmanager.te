@@ -1,0 +1,5 @@
+# Spawn /vendor/bin/qmi-proxy helper
+allow vendor_modemmanager vendor_qmi_exec:file rx_file_perms;
+
+# QRTR
+allow vendor_modemmanager self:qipcrtr_socket create_socket_perms_no_ioctl;
