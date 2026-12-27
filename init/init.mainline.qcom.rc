@@ -17,6 +17,21 @@ on init
     symlink /dev/ufs-bsg0 /dev/bsg/ufs-bsg0
     symlink /dev/ufs-bsg0 /dev/ufs-bsg
 
+# DSP
+on early-init
+    stop vendor.hexagonrpcd-adsp-rootpd
+    stop vendor.hexagonrpcd-adsp-sensorspd
+    stop vendor.hexagonrpcd-sdsp
+
+on start_dsp_services
+    start vendor.hexagonrpcd-adsp-rootpd
+    start vendor.hexagonrpcd-adsp-sensorspd
+    start vendor.hexagonrpcd-sdsp
+
+    restart --only-if-running vendor.audio-hal
+    restart --only-if-running vendor.audio-hal-aidl
+    restart --only-if-running vendor.sensors-mainline
+
 # Graphics (Mesa)
 on property:ro.hardware.egl=mesa && property:vendor.qcom.soc.msm_drm.gles_version=*
     setprop ro.opengles.version ${vendor.qcom.soc.msm_drm.gles_version}
@@ -80,6 +95,7 @@ on property:vendor.remoteproc.trigger_start=*
 on start_all_remoteproc
     trigger firmware_mounts_complete
     exec u:r:vendor_start_remoteproc:s0 -- /vendor/bin/sh /vendor/bin/init.mainline.qcom.start_remoteproc.sh
+    trigger start_dsp_services
     trigger start_modem_services
 
 # SoC properties
