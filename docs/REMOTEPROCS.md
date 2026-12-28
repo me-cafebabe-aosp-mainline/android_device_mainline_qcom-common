@@ -37,7 +37,7 @@ The name of a core is its `name` attribute with `.` replaced by `_`
 |-----|-----------|--------|
 | `ignore` | You set | `1` skips the core when starting all (not when started singly) |
 | `recovery` | You set | Written to the core's `recovery` attribute (for example `disabled`) |
-| `firmware` | You set | Overrides the firmware name the kernel requests for this core (written to its `firmware` attribute before the start). Normally the name comes from the DTS `firmware-name` |
+| `firmware` | You set | Overrides the firmware name the kernel requests for this core (written to its `firmware` attribute before the start). Normally the name comes from the DTS `firmware-name`. Useful for restoring device-specific firmware path to generic firmware path, and specifying to load `.mdt` firmware file instead of `.mbn` |
 | `is_started` | Script sets | `1` if the start was accepted or the core was already running, `0` if it failed |
 
 A core that is already `running` is left alone.
