@@ -19,8 +19,8 @@ DSP and implements the remote calls.
 | `vendor.hexagonrpcd-adsp-sensorspd` | `hexagonrpcd -f /dev/fastrpc-adsp -d adsp -s -R /vendor/etc/hexagonrpcd-root` | The sensors domain |
 | SDSP service | `hexagonrpcd-sdsp.rc` | Devices with a separate sensors DSP |
 
-Both run in class `core` as `system`. Add them to a SoC with the
-packages `hexagonrpcd_adsp_rootpd_phony` and
+Both run as `system`, started on `start_dsp_services` event.
+Add them to a SoC with the packages `hexagonrpcd_adsp_rootpd_phony` and
 `hexagonrpcd_adsp_sensorspd_phony` (see `soc/sm7150/product.mk`).
 
 ## Root directory (HexagonFS)
