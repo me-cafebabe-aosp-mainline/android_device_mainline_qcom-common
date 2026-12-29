@@ -12,6 +12,13 @@
 |-------|-----------|-------------|
 | true | power-off-alarm | RTC alarm for DeskClock. See `hardware/mainline/qcom/power-off-alarm/README.md` |
 
+## Radio
+
+### TARGET_RADIO_HAL
+| Value | Directory | Description |
+|-------|-----------|-------------|
+| qrild | radio-hal_qrild | A fork of [aospm qrild](https://github.com/aospm/qrild), located at `hardware/mainline/aospm/qrild`, was primarily tested on SDM845 and SDM429 SoC. |
+
 ## Time
 
 ### TARGET_USES_TIMEKEEP
