@@ -55,10 +55,11 @@ on start_modem_services && property:vendor.qcom.soc.enable_modem_services=1
 
     start vendor.pd-mapper
 
-    start vendor.tqftpserv
-    start vendor.rmtfs
+    enable vendor.tqftpserv
+    enable vendor.rmtfs
 
-    start vendor.modemmanager
+on property:init.svc.vendor.tqftpserv=running && property:init.svc.vendor.rmtfs=running
+    enable vendor.modemmanager
 
 on shutdown
     stop vendor.rmtfs
