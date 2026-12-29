@@ -15,5 +15,6 @@ allow rmtfs vendor_sysfs_mss:dir { open read search };
 allow rmtfs vendor_sysfs_remoteproc:dir { open read search };
 allow rmtfs vendor_sysfs_remoteproc:file read;
 allow rmtfs vendor_sysfs_remoteproc:file { open write };
+allow rmtfs vendor_sysfs_remoteproc:lnk_file read;
 allow rmtfs vendor_sysfs_rmtfs:dir search;
 allow rmtfs vendor_sysfs_rmtfs:file { open read };

@@ -1,0 +1,3 @@
+# qrtr.ko binds a port below 0x4000 as it loads, which needs this. Without it
+# neither the modem nor the Wi-Fi processor start.
+allow vendor_modprobe self:capability net_admin;

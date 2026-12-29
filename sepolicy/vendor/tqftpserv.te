@@ -8,5 +8,6 @@ allow tqftpserv kmsg_debug_device:chr_file rw_file_perms;
 allow tqftpserv self:qipcrtr_socket { connect create getattr read setopt write };
 allow tqftpserv vendor_sysfs_remoteproc:dir { open read search };
 allow tqftpserv vendor_sysfs_remoteproc:file { open read };
+allow tqftpserv vendor_sysfs_remoteproc:lnk_file read;
 allow tqftpserv tqftpserv_vendor_data_file:dir { add_name create open read search write };
 allow tqftpserv tqftpserv_vendor_data_file:file { create getattr open read write };
