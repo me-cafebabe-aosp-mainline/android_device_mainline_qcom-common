@@ -1,2 +1,6 @@
+# Remoteproc
+genfscon sysfs /bus/platform/drivers/qcom-q6v5-mss	u:object_r:vendor_sysfs_mss:s0
+genfscon sysfs /class/remoteproc			u:object_r:vendor_sysfs_remoteproc:s0
+
 # SoC info
 genfscon sysfs /devices/soc0	u:object_r:vendor_sysfs_soc_info:s0
