@@ -1,6 +1,6 @@
 # SoC
-ro.vendor.qcom.soc.		u:object_r:vendor_qcom_soc_prop:s0
-vendor.qcom.soc.		u:object_r:vendor_qcom_soc_prop:s0
+ro.vendor.qcom.			u:object_r:vendor_qcom_prop:s0
+vendor.qcom.			u:object_r:vendor_qcom_prop:s0
 
 # USB
 vendor.sys.usb.			u:object_r:vendor_usb_prop:s0

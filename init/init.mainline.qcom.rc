@@ -38,6 +38,7 @@ on property:ro.hardware.egl=mesa && property:vendor.qcom.soc.msm_drm.gles_versio
 
 # Modem
 on early-init
+    setprop vendor.qcom.modem.ready 0
     stop vendor.modemmanager
 
 on post-fs-data
@@ -59,6 +60,9 @@ on start_modem_services && property:vendor.qcom.soc.enable_modem_services=1
     enable vendor.rmtfs
 
 on property:init.svc.vendor.tqftpserv=running && property:init.svc.vendor.rmtfs=running
+    setprop vendor.qcom.modem.ready 1
+
+on property:vendor.qcom.modem.ready=1
     class_start qcom_modem
     enable vendor.modemmanager
 

@@ -7,4 +7,4 @@ allow vendor_qcom_init_sh vendor_shell_exec:file rx_file_perms;
 allow vendor_qcom_init_sh vendor_toolbox_exec:file rx_file_perms;
 
 r_dir_file(vendor_qcom_init_sh, vendor_sysfs_soc_info)
-set_prop(vendor_qcom_init_sh, vendor_qcom_soc_prop)
+set_prop(vendor_qcom_init_sh, vendor_qcom_prop)
