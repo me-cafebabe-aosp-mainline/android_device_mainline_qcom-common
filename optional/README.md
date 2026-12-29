@@ -5,6 +5,13 @@
 |-------|-----------|-------------|
 | qcom-caf-aidl | boot-hal_qcom-caf-aidl | Downstream boot control HAL from hardware/qcom-caf/bootctrl |
 
+## GNSS
+
+### TARGET_GNSS_HAL
+| Value | Directory | Description |
+|-------|-----------|-------------|
+| kona | gnss-hal_kona | A GNSS HAL that was originally made for SM8250 (`kona`) SoC. See `hardware/mainline/qcom-experimental/interfaces/gnss/kona/README.md`. |
+
 ## Power-off alarm
 
 ### TARGET_USES_POWEROFF_ALARM
