@@ -95,7 +95,8 @@ PRODUCT_PACKAGES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(MAINLINE_QCOM_COMMON_PATH) \
-    hardware/mainline/qcom
+    hardware/mainline/qcom \
+    hardware/mainline/qcom-experimental
 
 # Utilities
 PRODUCT_PACKAGES += \
