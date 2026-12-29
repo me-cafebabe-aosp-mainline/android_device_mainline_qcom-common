@@ -59,6 +59,7 @@ on start_modem_services && property:vendor.qcom.soc.enable_modem_services=1
     enable vendor.rmtfs
 
 on property:init.svc.vendor.tqftpserv=running && property:init.svc.vendor.rmtfs=running
+    class_start qcom_modem
     enable vendor.modemmanager
 
 on shutdown
