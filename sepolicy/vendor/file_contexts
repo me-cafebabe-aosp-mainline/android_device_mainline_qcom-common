@@ -15,6 +15,7 @@
 
 # Executables
 /(vendor|system/vendor)/bin/hw/android\.hardware\.boot-service.qti		u:object_r:hal_bootctl_default_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.gnss-service\.qmi-loc		u:object_r:hal_gnss_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.usb-service\.qti		u:object_r:hal_usb_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.usb\.gadget-service\.qti	u:object_r:hal_usb_gadget_default_exec:s0
 /(vendor|system/vendor)/bin/hexagonrpcd						u:object_r:vendor_hexagonrpcd_exec:s0
