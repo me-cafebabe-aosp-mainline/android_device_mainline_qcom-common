@@ -7,3 +7,5 @@ gpu_access(vendor_msm_drm_quirks)
 set_prop(vendor_msm_drm_quirks, vendor_mesa_prop)
 set_prop(vendor_msm_drm_quirks, vendor_minigbm_prop)
 set_prop(vendor_msm_drm_quirks, vendor_qcom_prop)
+
+allow vendor_msm_drm_quirks kmsg_device:chr_file rw_file_perms;
