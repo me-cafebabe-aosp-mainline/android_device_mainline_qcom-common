@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<!-- The sizes the camera service offers, at the stock bit rates. No 2160p: the
+     software image processor can not keep up with 30 fps at that size. -->
+<!DOCTYPE MediaSettings SYSTEM "/system/etc/media_profiles_V1_0.dtd">
+<MediaSettings>
+    <CamcorderProfiles cameraId="0">
+        <EncoderProfile quality="low" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="high" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="qcif" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="qvga" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="512000" width="320" height="240" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="480p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="5000000" width="640" height="480" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="720p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="14000000" width="1280" height="720" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="1080p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapselow" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapsehigh" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapseqcif" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapseqvga" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="512000" width="320" height="240" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse480p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="5000000" width="640" height="480" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse720p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="14000000" width="1280" height="720" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse1080p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="highspeedlow" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="28000000" width="1280" height="720" frameRate="120" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="highspeedhigh" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="28000000" width="1280" height="720" frameRate="120" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="highspeed720p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="28000000" width="1280" height="720" frameRate="120" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <ImageEncoding quality="95" />
+        <ImageEncoding quality="80" />
+        <ImageEncoding quality="70" />
+        <ImageDecoding memCap="20000000" />
+    </CamcorderProfiles>
+    <CamcorderProfiles cameraId="1">
+        <EncoderProfile quality="low" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="high" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="qcif" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="qvga" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="512000" width="320" height="240" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="480p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="5000000" width="640" height="480" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="720p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="14000000" width="1280" height="720" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="1080p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapselow" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapsehigh" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapseqcif" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapseqvga" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="512000" width="320" height="240" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse480p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="5000000" width="640" height="480" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse720p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="14000000" width="1280" height="720" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse1080p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <ImageEncoding quality="95" />
+        <ImageEncoding quality="80" />
+        <ImageEncoding quality="70" />
+        <ImageDecoding memCap="20000000" />
+    </CamcorderProfiles>
+    <CamcorderProfiles cameraId="2">
+        <EncoderProfile quality="low" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="high" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="qcif" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="qvga" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="512000" width="320" height="240" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="480p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="5000000" width="640" height="480" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="720p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="14000000" width="1280" height="720" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="1080p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapselow" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapsehigh" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapseqcif" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="192000" width="176" height="144" frameRate="30" />
+            <Audio codec="amrnb" bitRate="12200" sampleRate="8000" channels="1" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapseqvga" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="512000" width="320" height="240" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse480p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="5000000" width="640" height="480" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse720p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="14000000" width="1280" height="720" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <EncoderProfile quality="timelapse1080p" fileFormat="mp4" duration="30">
+            <Video codec="h264" bitRate="20000000" width="1920" height="1080" frameRate="30" />
+            <Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" />
+        </EncoderProfile>
+        <ImageEncoding quality="95" />
+        <ImageEncoding quality="80" />
+        <ImageEncoding quality="70" />
+        <ImageDecoding memCap="20000000" />
+    </CamcorderProfiles>
+    <EncoderOutputFileFormat name="3gp" />
+    <EncoderOutputFileFormat name="mp4" />
+    <VideoEncoderCap name="h264" enabled="true"
+        minBitRate="64000" maxBitRate="28000000"
+        minFrameWidth="176" maxFrameWidth="1920"
+        minFrameHeight="144" maxFrameHeight="1080"
+        minFrameRate="15" maxFrameRate="120" />
+    <AudioEncoderCap name="aac" enabled="true"
+        minBitRate="8000" maxBitRate="156000"
+        minSampleRate="8000" maxSampleRate="48000"
+        minChannels="1" maxChannels="2" />
+    <AudioEncoderCap name="amrwb" enabled="true"
+        minBitRate="6600" maxBitRate="23050"
+        minSampleRate="16000" maxSampleRate="16000"
+        minChannels="1" maxChannels="1" />
+    <AudioEncoderCap name="amrnb" enabled="true"
+        minBitRate="5525" maxBitRate="12200"
+        minSampleRate="8000" maxSampleRate="8000"
+        minChannels="1" maxChannels="1" />
+    <VideoDecoderCap name="wmv" enabled="false" />
+    <AudioDecoderCap name="wma" enabled="false" />
+</MediaSettings>
