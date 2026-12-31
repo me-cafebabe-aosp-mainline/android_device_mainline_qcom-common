@@ -1,3 +1,8 @@
+# README.md - device/mainline/qcom-common/optional
+
+Important note: The components in `hardware/mainline/qcom-experimental` are experimental,
+which are less guaranteed to work properly for other devices or SoCs.
+
 ## Boot control HAL
 
 ### TARGET_BOOT_HAL
