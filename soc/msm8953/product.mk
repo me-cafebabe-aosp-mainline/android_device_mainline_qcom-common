@@ -39,7 +39,6 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.vendor.v4l2_codec2.decoder.supported.vp9=true \
     ro.vendor.v4l2_codec2.encode_concurrent_instances=4 \
     ro.vendor.v4l2_codec2.encoder.supported.h264=true \
-    ro.vendor.v4l2_codec2.encoder.supported.hevc=true \
     ro.vendor.v4l2_codec2.encoder.supported.vp8=true
 
 TARGET_V4L2_CODEC2_USE_EXAMPLE_CONFIGURATION := false
