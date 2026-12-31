@@ -10,6 +10,7 @@
 ### TARGET_GNSS_HAL
 | Value | Directory | Description |
 |-------|-----------|-------------|
+| qmi-loc | gnss-hal_qmi-loc | A GNSS HAL that talks QMI LOC to the modem over QRTR, was originally made for MSM8953 SoC. Located at `hardware/mainline/qcom-experimental/interfaces/gnss/qmi-loc`. |
 | kona | gnss-hal_kona | A GNSS HAL that was originally made for SM8250 (`kona`) SoC. See `hardware/mainline/qcom-experimental/interfaces/gnss/kona/README.md`. |
 
 ## Power-off alarm
